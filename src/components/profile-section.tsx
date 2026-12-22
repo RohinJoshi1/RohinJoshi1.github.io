@@ -73,9 +73,9 @@ export function ProfileSection({ aboutMe }: ProfileSectionProps) {
               <span className="tracking-wider uppercase">Blog</span>
             </a>
           )}
-          {aboutMe.cvUrl && (
+          {aboutMe.resumeUrl && (
             <a
-              href={aboutMe.cvUrl}
+              href={aboutMe.resumeUrl}
               className="group inline-flex items-center gap-2 text-xs text-muted hover:text-foreground transition-colors duration-300"
               target="_blank"
               rel="noopener noreferrer"
@@ -84,7 +84,7 @@ export function ProfileSection({ aboutMe }: ProfileSectionProps) {
                 size={12}
                 className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-300"
               />
-              <span className="tracking-wider uppercase">CV</span>
+              <span className="tracking-wider uppercase">Resume</span>
             </a>
           )}
         </div>

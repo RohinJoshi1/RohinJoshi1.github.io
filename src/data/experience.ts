@@ -11,19 +11,30 @@ export interface Experience {
 
 export const experienceData: Experience[] = [
   {
-    date: "May 2026 — Present",
-    title: "Software Engineer",
+    date: "Aug 2026 — Dec 2026",
+    title: "Graduate Student Researcher, Automated Reasoning Group",
+    company: "Amazon Web Services",
+    location: "Mountain View, CA",
+    description:
+      "Built a policy reasoner in which an LLM translates natural-language policies into SMT formulas that Z3 and cvc5 decide, along with its evaluation platform: 34 tasks, 16,269 cases, and up to 90.2% accuracy.",
+    companyUrl: "https://aws.amazon.com",
+  },
+  {
+    date: "May 2026 — Aug 2026",
+    title: "Software Engineering Intern, Windows on Snapdragon",
     company: "Qualcomm",
     location: "San Diego, CA",
+    description:
+      "Built a horizontally scalable gRPC control plane that runs concurrent hardware workflows across drivers, cutting processing time per driver by 24×. Built an AST-driven generator of fuzzing harnesses for 80% of Windows-on-ARM drivers, plus an LLM proposer loop that raised coverage from ~20% to ~40% and found 200+ bugs in 2 days.",
     companyUrl: "https://www.qualcomm.com",
   },
   {
-    date: "Oct 2024 — Oct 2025",
-    title: "Software Engineer",
+    date: "Sep 2024 — Oct 2025",
+    title: "Software Engineer, Performance Engineering",
     company: "Borg Markkula Oy",
     location: "Helsinki, Finland",
     description:
-      "Designed and implemented a parallel cut-and-fill mesh processing algorithm using ray projections for localized mesh mutations, reducing mesh modification runtime from 10 seconds to 30 ms per operation. Eliminated contention in dependent operations by decoupling transformation planning from execution and enabling parallel execution across worker threads with lock-free queues, reducing runtime from 20s to 500ms. Optimized CPU cache performance on hot paths for geometric operations using stride-N patterns and tiling, increasing operation throughput by 5x. Collaborated with Aalto University and StillFold to develop an origami simulator using a multi-task U-Net (ResNet34 encoder) for feature extraction and a divide-and-conquer algorithm coupled with bidirectional EWMA for line thinning.",
+      "Designed a parallel mesh-mutation engine with work stealing and partitioning, reducing latency from 10 s to 30 ms. Built a task scheduler with lock-free synchronization (40× lower latency) and AABB-tree spatial indexing to prune intersection and proximity queries.",
     companyUrl: "https://www.borgmarkkula.com",
   },
   {

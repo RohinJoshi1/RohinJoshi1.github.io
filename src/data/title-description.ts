@@ -4,7 +4,7 @@ export interface CustomMetadata {
 }
 
 export const customMetadata: CustomMetadata = {
-  title: "Rohin Joshi | Computer Systems & Security",
+  title: "Rohin Joshi | Database Systems",
   description:
-    "Graduate student at Carnegie Mellon University working on databases, distributed systems, security, and high-performance applications.",
+    "Graduate student at Carnegie Mellon University working on query optimization, storage engines, and distributed systems.",
 };

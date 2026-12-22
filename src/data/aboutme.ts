@@ -6,7 +6,7 @@ export interface AboutMe {
   email: string;
   imageUrl?: string;
   blogUrl?: string;
-  cvUrl?: string;
+  resumeUrl?: string;
   googleScholarUrl?: string;
   twitterUsername?: string;
   githubUsername?: string;
@@ -22,13 +22,13 @@ export const aboutMe: AboutMe = {
   title: "M.S. Student in Information Security",
   institution: "Carnegie Mellon University",
   description:
-    "I'm a graduate student at <a href='https://www.cmu.edu'>Carnegie Mellon University</a> working at the intersection of computer systems and security. My research interests span database internals (query optimizers in particular), OS internals, performance optimization, storage systems, distributed systems, and vulnerability research. I also make really good coffee, love fountain pens, and going on long walks.",
+    "I'm a graduate student at <a href='https://www.cmu.edu'>Carnegie Mellon University</a> specializing in computer systems, and a contributor to <a href='https://github.com/duckdb/duckdb'>DuckDB</a>. My research interests are in database internals, including query optimization and storage engines, and distributed systems. Previously, I've worked on computational geometry algorithms, OS kernel security and cryptography, and automated and LLM reasoning.<br /><br />Outside of work, I play table tennis, hike, cook, make really good coffee, and love fountain pens and long walks.",
   email: "rohinj@andrew.cmu.edu",
   imageUrl: "/images/profile.jpg",
   googleScholarUrl:
     "https://scholar.google.com/citations?user=XThGjbAAAAAJ&hl=en",
   githubUsername: "RohinJoshi1",
   linkedinUsername: "rohinjoshi1",
-  cvUrl: "/Rohin_Joshi_Resume.pdf",
+  resumeUrl: "/Rohin_Joshi_Resume.pdf",
   institutionUrl: "https://www.cmu.edu",
 };

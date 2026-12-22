@@ -72,6 +72,19 @@ export function PortfolioEntry({ portfolio }: { portfolio: Portfolio }) {
               <span className="tracking-wider uppercase">Code</span>
             </a>
           )}
+          {portfolio.links?.map((link) => (
+            <a
+              key={link.url}
+              href={link.url}
+              className="group inline-flex items-center gap-2 text-xs text-muted hover:text-foreground transition-colors duration-300"
+            >
+              <ArrowUpRight
+                size={12}
+                className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-300"
+              />
+              <span className="tracking-wider uppercase">{link.label}</span>
+            </a>
+          ))}
         </div>
         <p className="text-sm text-muted mb-4 mt-4 italic">
           {portfolio.description}
